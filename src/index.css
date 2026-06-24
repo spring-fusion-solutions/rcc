@@ -1,0 +1,24 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700;800;900&family=Barlow+Condensed:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400&family=Barlow:wght@300;400;500;600;700&family=Oswald:wght@400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html { scroll-behavior: smooth; font-size: 16px; }
+  body { @apply bg-white text-ink font-body antialiased overflow-x-hidden; }
+  ::selection { @apply bg-emerald text-white; }
+}
+
+@layer components {
+  .lbl { @apply font-accent text-[0.68rem] font-700 tracking-[0.32em] uppercase text-emerald; }
+  .btn-primary { @apply inline-flex items-center gap-2 font-heading font-700 text-sm tracking-[0.18em] uppercase px-8 py-4 bg-forest text-white border-2 border-forest transition-all duration-300 cursor-pointer hover:bg-emerald hover:border-emerald hover:shadow-emerald; }
+  .btn-outline { @apply inline-flex items-center gap-2 font-heading font-700 text-sm tracking-[0.18em] uppercase px-8 py-4 bg-transparent text-forest border-2 border-forest transition-all duration-300 cursor-pointer hover:bg-forest hover:text-white; }
+  .section-pad { @apply py-24 px-4 md:px-8 lg:px-12; }
+  .container-rcc { @apply max-w-7xl mx-auto; }
+}
+
+@layer utilities {
+  .font-700 { font-weight: 700; }
+  .bg-hero-noise { background-image: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none'%3E%3Cg fill='%230B361B' fill-opacity='0.03'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E"); }
+}
